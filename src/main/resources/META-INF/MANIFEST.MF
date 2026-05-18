@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Main-Class: ps.disergent.client.Client
+Class-Path: ftp4j-1.7.2.jar jsr305-1.3.9.jar error_prone_annotations-2.0
+ .18.jar guava-22.0.jar gson-2.7.jar slf4j-api-1.7.30.jar j2objc-annotat
+ ions-1.1.jar animal-sniffer-annotations-1.14.jar
+

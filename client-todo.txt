@@ -1,0 +1,9 @@
+make 602 have achievements on gameframe
+poison is always 317 hitmarks (and it's messed up with number out of splat)
+Chat colors on resizable are not aesthetically pleasing (sometimes not legible)
+Screenshot button
+Add a new trading interface, shows spaces free, etc (maybe a button that adds all items from your inventory?)
+WASD camera
+Center boosts on curses interface
+Zoom has no toggle
+Player dialogue is completely broken (thankfully there's none in the game afaik)
